@@ -1,11 +1,15 @@
 # Home Theatre Power Supply Repair & Custom Rectifier Rebuild
 
+[![YouTube Short](https://img.shields.io/badge/YouTube%20Short-Video-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/shorts/V3ipkwj8jac)
+[![MIT License](https://img.shields.io/badge/License-MIT-green.svg?style=flat)](LICENSE)
+
 > **Safety Warning:** This project involves a mains-powered (220VAC) audio unit. Mains voltage can cause fatal electric shock. No mains build steps, mains wiring diagrams, or reproduction instructions are provided.
 
 ## Overview
 Diagnostic fault-finding and rectifier stage rebuild for a non-working home-theatre subwoofer/speaker unit. Using a digital multimeter in diode-test mode, shorted rectifier diodes were identified on the internal power board. A replacement rectifier and filter stage was built on zero PCB (perfboard), wired to the internal step-down transformer secondary and control panel rails, and verified with audio playback.
 
 - **Video Demonstration:** [YouTube Short (@TinkerVolt)](https://www.youtube.com/shorts/V3ipkwj8jac)
+- **Safety Notice:** [SAFETY.md](SAFETY.md)
 
 ## Photos
 | Full Setup | Circuit Close-Up | Working Output |
