@@ -7,6 +7,11 @@ Diagnostic fault-finding and rectifier stage rebuild for a non-working home-thea
 
 - **Video Demonstration:** [YouTube Short (@TinkerVolt)](https://www.youtube.com/shorts/V3ipkwj8jac)
 
+## Photos
+| Full Setup | Circuit Close-Up | Working Output |
+| --- | --- | --- |
+| <img src="home-theatre_setup.jpg" width="220" alt="Full setup" /> | <img src="home-theatre_circuit.jpg" width="220" alt="Circuit close-up" /> | <img src="home-theatre_output.jpg" width="220" alt="Working output" /> |
+
 ## Observed Hardware & Tools
 - Internal step-down transformer (9VAC secondary label)
 - Zero PCB / perfboard
